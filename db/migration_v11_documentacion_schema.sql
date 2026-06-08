@@ -1,0 +1,244 @@
+-- ============================================
+-- Migration v11: Documentación Completa del Schema
+-- ============================================
+-- Este archivo documenta todas las tablas y columnas del sistema
+-- para referencia futura y para verificar campos faltantes
+
+-- ============================================
+-- TABLA: pacientes
+-- ============================================
+-- CREATE TABLE IF NOT EXISTS pacientes (
+--     id INT AUTO_INCREMENT PRIMARY KEY,
+--     nombre_completo VARCHAR(150) NOT NULL,
+--     documento_identidad VARCHAR(50) UNIQUE,
+--     email VARCHAR(100) UNIQUE,
+--     telefono VARCHAR(20),
+--     whatsapp VARCHAR(20) NULL,
+--     fecha_nacimiento DATE,
+--     sexo VARCHAR(20) NULL,
+--     estado_civil VARCHAR(50) NULL,
+--     direccion TEXT NULL,
+--     contacto_emergencia VARCHAR(150) NULL,
+--     preferencias_notif ENUM('email','whatsapp','ambos') DEFAULT 'ambos',
+--     historial_medico TEXT,
+--     password_hash VARCHAR(255) NULL,
+--     creado_en DATETIME DEFAULT CURRENT_TIMESTAMP
+-- );
+
+-- ============================================
+-- TABLA: doctores
+-- ============================================
+-- CREATE TABLE IF NOT EXISTS doctores (
+--     id INT AUTO_INCREMENT PRIMARY KEY,
+--     nombre_completo VARCHAR(150) NOT NULL,
+--     especialidad VARCHAR(100) NOT NULL,
+--     especialidad_secundaria VARCHAR(100) DEFAULT NULL,
+--     email VARCHAR(100) UNIQUE,
+--     telefono VARCHAR(20),
+--     activo TINYINT(1) DEFAULT 1,
+--     username VARCHAR(50) UNIQUE DEFAULT NULL,
+--     password_hash VARCHAR(255) DEFAULT NULL,
+--     precio_consulta DECIMAL(10,2) DEFAULT 0,
+--     anios_experiencia INT DEFAULT 0,
+--     acerca_de TEXT,
+--     ciudad VARCHAR(100) DEFAULT 'Bogotá',
+--     pais VARCHAR(100) DEFAULT 'Colombia',
+--     idiomas JSON,
+--     dias_disponibles JSON,
+--     horarios JSON,
+--     imagen_url VARCHAR(255),
+--     creado_en DATETIME DEFAULT CURRENT_TIMESTAMP
+-- );
+
+-- ============================================
+-- TABLA: citas
+-- ============================================
+-- CREATE TABLE IF NOT EXISTS citas (
+--     id INT AUTO_INCREMENT PRIMARY KEY,
+--     paciente_id INT NOT NULL,
+--     doctor_id INT NOT NULL,
+--     fecha_hora DATETIME NOT NULL,
+--     motivo_consulta TEXT,
+--     imagen_data TEXT NULL,
+--     estado ENUM('pendiente','confirmada','cancelada','completada') DEFAULT 'pendiente',
+--     tipo_cita ENUM('online','domicilio','ecografia','consultorio') DEFAULT 'consultorio',
+--     direccion TEXT NULL,
+--     estado_reprogramacion ENUM('ninguna','solicitada','aceptada') DEFAULT 'ninguna',
+--     notas_reprogramacion TEXT,
+--     fecha_original DATETIME,
+--     notas_doctor TEXT,
+--     metodo_pago VARCHAR(50),
+--     creado_en DATETIME DEFAULT CURRENT_TIMESTAMP,
+--     FOREIGN KEY (paciente_id) REFERENCES pacientes(id) ON DELETE CASCADE,
+--     FOREIGN KEY (doctor_id) REFERENCES doctores(id) ON DELETE CASCADE
+-- );
+
+-- ============================================
+-- TABLA: historias_clinicas
+-- ============================================
+-- CREATE TABLE IF NOT EXISTS historias_clinicas (
+--     id INT AUTO_INCREMENT PRIMARY KEY,
+--     cita_id INT NOT NULL,
+--     paciente_id INT NOT NULL,
+--     doctor_id INT NOT NULL,
+--     razon_consulta TEXT,
+--     tiempo_evolucion VARCHAR(255),
+--     sintomas_principales TEXT,
+--     antecedentes_patologicos TEXT,
+--     antecedentes_no_patologicos TEXT,
+--     antecedentes_familiares TEXT,
+--     medicamentos_actuales TEXT,
+--     dosis VARCHAR(100),
+--     frecuencia VARCHAR(100),
+--     automedicacion TEXT,
+--     pa_sistolica VARCHAR(10),
+--     pa_diastolica VARCHAR(10),
+--     frecuencia_cardiaca VARCHAR(10),
+--     temperatura VARCHAR(10),
+--     saturacion_o2 VARCHAR(10),
+--     hallazgos_relevantes TEXT,
+--     diagnostico_presuntivo TEXT,
+--     diagnostico_diferencial TEXT,
+--     estudios_solicitados TEXT,
+--     tratamiento_indicado TEXT,
+--     medicacion_recetada TEXT,
+--     recomendaciones TEXT,
+--     seguimiento TEXT,
+--     creado_en DATETIME DEFAULT CURRENT_TIMESTAMP,
+--     FOREIGN KEY (cita_id) REFERENCES citas(id) ON DELETE CASCADE,
+--     FOREIGN KEY (paciente_id) REFERENCES pacientes(id) ON DELETE CASCADE,
+--     FOREIGN KEY (doctor_id) REFERENCES doctores(id) ON DELETE CASCADE
+-- );
+
+-- ============================================
+-- TABLA: medico_servicios
+-- ============================================
+-- CREATE TABLE IF NOT EXISTS medico_servicios (
+--     id INT AUTO_INCREMENT PRIMARY KEY,
+--     doctor_id INT NOT NULL,
+--     tipo_servicio ENUM('online','domicilio','ecografia','consultorio') NOT NULL,
+--     precio DECIMAL(10,2) NOT NULL,
+--     direccion_consultorio TEXT NULL,
+--     direccion_consultorio_2 TEXT NULL,
+--     activo TINYINT(1) DEFAULT 1,
+--     creado_en DATETIME DEFAULT CURRENT_TIMESTAMP,
+--     actualizado_en DATETIME ON UPDATE CURRENT_TIMESTAMP,
+--     FOREIGN KEY (doctor_id) REFERENCES doctores(id) ON DELETE CASCADE,
+--     UNIQUE KEY unique_doctor_service (doctor_id, tipo_servicio)
+-- );
+
+-- ============================================
+-- TABLA: paciente_imagenes
+-- ============================================
+-- CREATE TABLE IF NOT EXISTS paciente_imagenes (
+--     id INT AUTO_INCREMENT PRIMARY KEY,
+--     paciente_id INT NOT NULL,
+--     cita_id INT NULL,
+--     tipo ENUM('historial','cita','otro') DEFAULT 'historial',
+--     descripcion VARCHAR(255),
+--     imagen_data TEXT NOT NULL,
+--     creado_en DATETIME DEFAULT CURRENT_TIMESTAMP,
+--     FOREIGN KEY (paciente_id) REFERENCES pacientes(id) ON DELETE CASCADE,
+--     FOREIGN KEY (cita_id) REFERENCES citas(id) ON DELETE SET NULL
+-- );
+
+-- ============================================
+-- TABLA: administradores
+-- ============================================
+-- CREATE TABLE IF NOT EXISTS administradores (
+--     id INT AUTO_INCREMENT PRIMARY KEY,
+--     username VARCHAR(50) UNIQUE NOT NULL,
+--     password_hash VARCHAR(255) NOT NULL,
+--     email VARCHAR(100) UNIQUE NOT NULL,
+--     creado_en DATETIME DEFAULT CURRENT_TIMESTAMP
+-- );
+
+-- ============================================
+-- TABLA: password_resets
+-- ============================================
+-- CREATE TABLE IF NOT EXISTS password_resets (
+--     id INT AUTO_INCREMENT PRIMARY KEY,
+--     email VARCHAR(100) NOT NULL,
+--     codigo VARCHAR(6) NOT NULL,
+--     expiracion DATETIME NOT NULL,
+--     usado TINYINT(1) DEFAULT 0,
+--     creado_en DATETIME DEFAULT CURRENT_TIMESTAMP
+-- );
+
+-- ============================================
+-- TABLA: tokens_confirmacion
+-- ============================================
+-- CREATE TABLE IF NOT EXISTS tokens_confirmacion (
+--     id INT AUTO_INCREMENT PRIMARY KEY,
+--     cita_id INT NOT NULL,
+--     token VARCHAR(64) NOT NULL UNIQUE,
+--     creado_en DATETIME DEFAULT CURRENT_TIMESTAMP,
+--     expires_at DATETIME NOT NULL,
+--     usado BOOLEAN DEFAULT FALSE,
+--     FOREIGN KEY (cita_id) REFERENCES citas(id) ON DELETE CASCADE
+-- );
+
+-- ============================================
+-- TABLA: config_notificaciones
+-- ============================================
+-- CREATE TABLE IF NOT EXISTS config_notificaciones (
+--     id INT AUTO_INCREMENT PRIMARY KEY,
+--     doctor_id INT NOT NULL UNIQUE,
+--     email_habilitado BOOLEAN DEFAULT TRUE,
+--     whatsapp_habilitado BOOLEAN DEFAULT TRUE,
+--     horas_antes INT DEFAULT 24,
+--     email_destino VARCHAR(100) NOT NULL,
+--     actualizado_en DATETIME ON UPDATE CURRENT_TIMESTAMP,
+--     FOREIGN KEY (doctor_id) REFERENCES doctores(id) ON DELETE CASCADE
+-- );
+
+-- ============================================
+-- TABLA: recordatorios_enviados
+-- ============================================
+-- CREATE TABLE IF NOT EXISTS recordatorios_enviados (
+--     id INT AUTO_INCREMENT PRIMARY KEY,
+--     cita_id INT NOT NULL,
+--     tipo ENUM('email','whatsapp') NOT NULL,
+--     token_id INT NULL,
+--     enviado_en DATETIME DEFAULT CURRENT_TIMESTAMP,
+--     confirmado BOOLEAN DEFAULT FALSE,
+--     confirmado_en DATETIME NULL,
+--     FOREIGN KEY (cita_id) REFERENCES citas(id) ON DELETE CASCADE,
+--     FOREIGN KEY (token_id) REFERENCES tokens_confirmacion(id) ON DELETE SET NULL,
+--     UNIQUE INDEX idx_recordatorio_cita_tipo (cita_id, tipo)
+-- );
+
+-- ============================================
+-- TABLA: logs_notificaciones
+-- ============================================
+-- CREATE TABLE IF NOT EXISTS logs_notificaciones (
+--     id INT AUTO_INCREMENT PRIMARY KEY,
+--     cita_id INT NULL,
+--     tipo ENUM('email','sms','whatsapp'),
+--     estado ENUM('enviado','error','pendiente') DEFAULT 'enviado',
+--     destinatario VARCHAR(100) NOT NULL,
+--     mensaje TEXT NOT NULL,
+--     fecha_envio DATETIME DEFAULT CURRENT_TIMESTAMP,
+--     FOREIGN KEY (cita_id) REFERENCES citas(id) ON DELETE SET NULL
+-- );
+
+-- ============================================
+-- ÍNDICES EXISTENTES
+-- ============================================
+-- citas: idx_citas_fecha, idx_citas_estado, idx_citas_paciente, idx_citas_doctor, 
+--        idx_citas_tipo, idx_citas_tipo_estado, idx_citas_estado_reprogramacion, 
+--        idx_citas_recordatorio
+-- historias_clinicas: idx_historias_paciente, idx_historias_doctor, idx_historias_cita
+-- paciente_imagenes: idx_paciente_imagenes_paciente
+-- password_resets: idx_password_resets_email
+-- tokens_confirmacion: idx_tokens_token, idx_tokens_expires
+
+-- ============================================
+-- VERIFICACIÓN DE CAMPOS
+-- ============================================
+-- Use este script para verificar que todas las columnas existen:
+
+-- SELECT TABLE_NAME, COLUMN_NAME, DATA_TYPE, IS_NULLABLE, COLUMN_DEFAULT
+-- FROM INFORMATION_SCHEMA.COLUMNS
+-- WHERE TABLE_SCHEMA = 'dra_ossa_db'
+-- ORDER BY TABLE_NAME, ORDINAL_POSITION;

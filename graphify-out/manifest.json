@@ -1,0 +1,607 @@
+{
+  "/home/mando/Documentos/PaginasWeb/draOssa/ai.py": {
+    "mtime": 1775111451.1657314,
+    "ast_hash": "b1e4994cab7e95478bf48b3de361019c",
+    "semantic_hash": "b1e4994cab7e95478bf48b3de361019c"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/debug-db.js": {
+    "mtime": 1773376711.686251,
+    "ast_hash": "3b968fd1e73e1fa67ece90f9e5c88f53",
+    "semantic_hash": "3b968fd1e73e1fa67ece90f9e5c88f53"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/package.json": {
+    "mtime": 1776401760.306453,
+    "ast_hash": "5e32c92496fcb160981a7474417fb1cc",
+    "semantic_hash": "5e32c92496fcb160981a7474417fb1cc"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/scripts/generate_db_docs.js": {
+    "mtime": 1778813589.9154122,
+    "ast_hash": "58b0ec547af39f4653b85616ec89d645",
+    "semantic_hash": "58b0ec547af39f4653b85616ec89d645"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/src/app.ts": {
+    "mtime": 1780167617.733441,
+    "ast_hash": "f00ec9ec1f6be4acae17a136d4dc31c1",
+    "semantic_hash": "f00ec9ec1f6be4acae17a136d4dc31c1"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/src/config/db.ts": {
+    "mtime": 1774413418.1387942,
+    "ast_hash": "444e3f6f84f628efe17e289775a35c56",
+    "semantic_hash": "444e3f6f84f628efe17e289775a35c56"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/src/controllers/citas.controller.ts": {
+    "mtime": 1779143927.4326046,
+    "ast_hash": "75fb8e75cd02b5fe8a0770e8c39a5e15",
+    "semantic_hash": "75fb8e75cd02b5fe8a0770e8c39a5e15"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/src/controllers/doctores.controller.ts": {
+    "mtime": 1780687900.572904,
+    "ast_hash": "ad735115898635b728d2eefffe159e8d",
+    "semantic_hash": "ad735115898635b728d2eefffe159e8d"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/src/controllers/fichas.controller.ts": {
+    "mtime": 1779145278.22193,
+    "ast_hash": "70c727e95aad5affa4f0c4f4fe310381",
+    "semantic_hash": "70c727e95aad5affa4f0c4f4fe310381"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/src/controllers/historias.controller.ts": {
+    "mtime": 1776722176.5885885,
+    "ast_hash": "49210544b20186f0fa412a048c10287d",
+    "semantic_hash": "49210544b20186f0fa412a048c10287d"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/src/controllers/noticias.controller.ts": {
+    "mtime": 1774487672.8846333,
+    "ast_hash": "3922811798c1f258cf2ac78103946811",
+    "semantic_hash": "3922811798c1f258cf2ac78103946811"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/src/controllers/notificaciones.controller.ts": {
+    "mtime": 1776998741.7607603,
+    "ast_hash": "3f178508243b1238f64d8a78ea4b5c35",
+    "semantic_hash": "3f178508243b1238f64d8a78ea4b5c35"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/src/controllers/pacientes.controller.ts": {
+    "mtime": 1780687301.581959,
+    "ast_hash": "b9e0c11e7385d6cc14869797d0c7afc1",
+    "semantic_hash": "b9e0c11e7385d6cc14869797d0c7afc1"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/src/corregir-doctor.ts": {
+    "mtime": 1774413507.8143537,
+    "ast_hash": "75ed880b780f7c9d3fda171b9befacad",
+    "semantic_hash": "75ed880b780f7c9d3fda171b9befacad"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/src/jobs/cleanup.job.ts": {
+    "mtime": 1777614503.9370422,
+    "ast_hash": "fc6907e7194b19f3f1ce8feebe45ac02",
+    "semantic_hash": "fc6907e7194b19f3f1ce8feebe45ac02"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/src/jobs/reminder.job.ts": {
+    "mtime": 1776722605.4444723,
+    "ast_hash": "3332a1194e97346550d912ef6c8bf138",
+    "semantic_hash": "3332a1194e97346550d912ef6c8bf138"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/src/middleware/auth.middleware.ts": {
+    "mtime": 1776721143.1527414,
+    "ast_hash": "f25ed79a5002c7651afd58f784f321b6",
+    "semantic_hash": "f25ed79a5002c7651afd58f784f321b6"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/src/migrate-utf8mb4.ts": {
+    "mtime": 1775316329.6661296,
+    "ast_hash": "cf1e9450c1232027fefaadf0bbbeee7c",
+    "semantic_hash": "cf1e9450c1232027fefaadf0bbbeee7c"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/src/migrate.ts": {
+    "mtime": 1773378008.489529,
+    "ast_hash": "279b334106227110876ee61b3315cd05",
+    "semantic_hash": "279b334106227110876ee61b3315cd05"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/src/routes/fichas.routes.ts": {
+    "mtime": 1779135202.721064,
+    "ast_hash": "26404cb335bef60384bc2496dc95da88",
+    "semantic_hash": "26404cb335bef60384bc2496dc95da88"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/src/server.ts": {
+    "mtime": 1780619806.90914,
+    "ast_hash": "64267614540410e89bf7654147bd39a2",
+    "semantic_hash": "64267614540410e89bf7654147bd39a2"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/src/services/notificaciones.service.ts": {
+    "mtime": 1778613574.220158,
+    "ast_hash": "2b90615e61fb181a3ec282f0c43f5d76",
+    "semantic_hash": "2b90615e61fb181a3ec282f0c43f5d76"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/test-connection.ts": {
+    "mtime": 1773376650.020425,
+    "ast_hash": "e91d17bfcd9b392d266adcfe04f45f0e",
+    "semantic_hash": "e91d17bfcd9b392d266adcfe04f45f0e"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/test-db-simple.js": {
+    "mtime": 1774575252.5170014,
+    "ast_hash": "f0246554114d007114dfdea41968cde5",
+    "semantic_hash": "f0246554114d007114dfdea41968cde5"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/test_db.js": {
+    "mtime": 1778814075.7370942,
+    "ast_hash": "5a2e0f50df1e97acd249aab93d496403",
+    "semantic_hash": "5a2e0f50df1e97acd249aab93d496403"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/test_query.ts": {
+    "mtime": 1778812756.2234168,
+    "ast_hash": "6b33ba20db4c19c1c69cefaf1b73f577",
+    "semantic_hash": "6b33ba20db4c19c1c69cefaf1b73f577"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backend/tsconfig.json": {
+    "mtime": 1773373529.7683468,
+    "ast_hash": "365948bde9ba527dad9e2a54908fe0d7",
+    "semantic_hash": "365948bde9ba527dad9e2a54908fe0d7"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/backup.sh": {
+    "mtime": 1776999600.300743,
+    "ast_hash": "aac900df7f8588ee5b428e5e1033892a",
+    "semantic_hash": "aac900df7f8588ee5b428e5e1033892a"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migrate_doctores.sh": {
+    "mtime": 1774490645.6378472,
+    "ast_hash": "324cfa0b995bf3340704d2ac321434c7",
+    "semantic_hash": "324cfa0b995bf3340704d2ac321434c7"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_add_doctor_auth.sql": {
+    "mtime": 1774803655.1844034,
+    "ast_hash": "696c74c5f364427f1f9a94f5f4c5a477",
+    "semantic_hash": "696c74c5f364427f1f9a94f5f4c5a477"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_mysql_app_user.sql": {
+    "mtime": 1776402659.2830858,
+    "ast_hash": "de378969cfaa3d06bd8bffb110aa6dd3",
+    "semantic_hash": "de378969cfaa3d06bd8bffb110aa6dd3"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v10_pacientes_campos.sql": {
+    "mtime": 1775154407.6171572,
+    "ast_hash": "8e7d148974c341873eb2cb49b01219ec",
+    "semantic_hash": "8e7d148974c341873eb2cb49b01219ec"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v11_documentacion_schema.sql": {
+    "mtime": 1775173258.133686,
+    "ast_hash": "f818e8f13c8ebbcae6681a2c22d96b60",
+    "semantic_hash": "f818e8f13c8ebbcae6681a2c22d96b60"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v12_imagen_timestamp.sql": {
+    "mtime": 1775185014.8087516,
+    "ast_hash": "a5939a0cfb50c3873d3b66b600a74b8f",
+    "semantic_hash": "a5939a0cfb50c3873d3b66b600a74b8f"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v13_utf8mb4.sql": {
+    "mtime": 1775316318.6030488,
+    "ast_hash": "4e949a7cfc20bd07007fc29f4a3f5c41",
+    "semantic_hash": "4e949a7cfc20bd07007fc29f4a3f5c41"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v14_noticias_salud.sql": {
+    "mtime": 1776288989.7240422,
+    "ast_hash": "94227c4743ed4fcfb7cfd559b069098b",
+    "semantic_hash": "94227c4743ed4fcfb7cfd559b069098b"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v15_drop_ant_no_patologicos.sql": {
+    "mtime": 1776296621.208711,
+    "ast_hash": "c202f86381c7e1359261a851668ea569",
+    "semantic_hash": "c202f86381c7e1359261a851668ea569"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v16_consentimientos.sql": {
+    "mtime": 1776355257.0055027,
+    "ast_hash": "d9af6b942be4c6f3449adf1cb06c7497",
+    "semantic_hash": "d9af6b942be4c6f3449adf1cb06c7497"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v17_auditoria_accesos.sql": {
+    "mtime": 1776972997.0141,
+    "ast_hash": "730debd5d81a36e925a1d7e3552e8973",
+    "semantic_hash": "730debd5d81a36e925a1d7e3552e8973"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v18_auditoria_hc.sql": {
+    "mtime": 1776973002.374137,
+    "ast_hash": "8c75ec02bd97781208c44842941d64a2",
+    "semantic_hash": "8c75ec02bd97781208c44842941d64a2"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v19_campos_pacientes.sql": {
+    "mtime": 1776973004.3701506,
+    "ast_hash": "7ca2c55aaa13b1bd2d93806afb5aef52",
+    "semantic_hash": "7ca2c55aaa13b1bd2d93806afb5aef52"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v2.sql": {
+    "mtime": 1774571001.785778,
+    "ast_hash": "6fab3dca990d56af3226c6de54b08756",
+    "semantic_hash": "6fab3dca990d56af3226c6de54b08756"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v20_indices_multimedico.sql": {
+    "mtime": 1776973010.257191,
+    "ast_hash": "e2bb01963bedb21f6fd9c0f3d749560b",
+    "semantic_hash": "e2bb01963bedb21f6fd9c0f3d749560b"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v21_politicas_retencion.sql": {
+    "mtime": 1776973013.2302115,
+    "ast_hash": "46ae30040f4744d5779d6b29c2dcd3bc",
+    "semantic_hash": "46ae30040f4744d5779d6b29c2dcd3bc"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v22_solicitudes_eliminacion.sql": {
+    "mtime": 1776973013.2312114,
+    "ast_hash": "fe2892cef15e3daa260609033d663303",
+    "semantic_hash": "fe2892cef15e3daa260609033d663303"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v28_campos_fichas.sql": {
+    "mtime": 1779146018.8054974,
+    "ast_hash": "98ed1c4e8cb4de45c313d072f5eef3db",
+    "semantic_hash": "98ed1c4e8cb4de45c313d072f5eef3db"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v29_campos_fichas_2.sql": {
+    "mtime": 1779146043.7076538,
+    "ast_hash": "eb0947216b667a8113ab3654f9a2d78c",
+    "semantic_hash": "eb0947216b667a8113ab3654f9a2d78c"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v30_campos_fichas_3.sql": {
+    "mtime": 1779146069.099813,
+    "ast_hash": "402ecde1d3883039940eda8d5e3d2ca7",
+    "semantic_hash": "402ecde1d3883039940eda8d5e3d2ca7"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v31_campos_fichas_4.sql": {
+    "mtime": 1779146120.1821334,
+    "ast_hash": "ad35280323253ce1a85018ec84d2ae75",
+    "semantic_hash": "ad35280323253ce1a85018ec84d2ae75"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v3_tipos_cita.sql": {
+    "mtime": 1774578713.4172878,
+    "ast_hash": "9d1df03f5a5fb874f7fcdc9848d52cd7",
+    "semantic_hash": "9d1df03f5a5fb874f7fcdc9848d52cd7"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v4_medico_servicios.sql": {
+    "mtime": 1774590373.3951578,
+    "ast_hash": "4f41dca83bd55a8abfbf7b494d633cda",
+    "semantic_hash": "4f41dca83bd55a8abfbf7b494d633cda"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v5_reprogramacion.sql": {
+    "mtime": 1774648274.8110485,
+    "ast_hash": "faf15c45bb46fbaac263e7173d7de86a",
+    "semantic_hash": "faf15c45bb46fbaac263e7173d7de86a"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v6_paciente_auth.sql": {
+    "mtime": 1774654065.9859014,
+    "ast_hash": "ba890e3a764e65cefdb7aa6d54118068",
+    "semantic_hash": "ba890e3a764e65cefdb7aa6d54118068"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v8_historias_clinicas.sql": {
+    "mtime": 1774734758.828137,
+    "ast_hash": "d46bce5674fe9a6f5d19dc924657cc73",
+    "semantic_hash": "d46bce5674fe9a6f5d19dc924657cc73"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migration_v9_notificaciones.sql": {
+    "mtime": 1775073157.2220848,
+    "ast_hash": "ed44704976e4e6f983659dab7fe31c0f",
+    "semantic_hash": "ed44704976e4e6f983659dab7fe31c0f"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migrations/20260424_especialidades.sql": {
+    "mtime": 1777000283.8339727,
+    "ast_hash": "ecf74a63705d7b40f545a5387c3f2734",
+    "semantic_hash": "ecf74a63705d7b40f545a5387c3f2734"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migrations/v24_reembolsos.sql": {
+    "mtime": 1778613194.804797,
+    "ast_hash": "f7b0b2db4bc935f8fd80e618edcabb85",
+    "semantic_hash": "f7b0b2db4bc935f8fd80e618edcabb85"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migrations/v25_configuracion.sql": {
+    "mtime": 1778613202.7908466,
+    "ast_hash": "cbc9bcd6110d496f4f5fce254a980270",
+    "semantic_hash": "cbc9bcd6110d496f4f5fce254a980270"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migrations/v26_propuestas_fecha.sql": {
+    "mtime": 1778613201.4628384,
+    "ast_hash": "b7aeaeaa7e31093c41ad139db608d036",
+    "semantic_hash": "b7aeaeaa7e31093c41ad139db608d036"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migrations/v27_indices_disponibilidad.sql": {
+    "mtime": 1778613208.6948833,
+    "ast_hash": "5a56df89e49d0f0a082ddbb19de915fa",
+    "semantic_hash": "5a56df89e49d0f0a082ddbb19de915fa"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migrations/v28_procedure_timeout.sql": {
+    "mtime": 1778613216.2129302,
+    "ast_hash": "e8a994a8498242810cafff68c2071c14",
+    "semantic_hash": "e8a994a8498242810cafff68c2071c14"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/migrations/v29_documentos_doctor.sql": {
+    "mtime": 1779680817.38013,
+    "ast_hash": "ba67d9e7b076585c200a16c59d0feea6",
+    "semantic_hash": "ba67d9e7b076585c200a16c59d0feea6"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/db/schema.sql": {
+    "mtime": 1774737091.3550413,
+    "ast_hash": "b3bdf8d15028f790eb1948e165fd2bf0",
+    "semantic_hash": "b3bdf8d15028f790eb1948e165fd2bf0"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/llm-env/bin/Activate.ps1": {
+    "mtime": 1774637786.666538,
+    "ast_hash": "ffb074b8336789578f50a6c1a1632342",
+    "semantic_hash": "ffb074b8336789578f50a6c1a1632342"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/llm-env/bin/jp.py": {
+    "mtime": 1774637831.8371108,
+    "ast_hash": "0ef92418e23ee72e9c6c43f6ddcc9bfd",
+    "semantic_hash": "0ef92418e23ee72e9c6c43f6ddcc9bfd"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/package.json": {
+    "mtime": 1777003213.1992471,
+    "ast_hash": "c6a84f415e1d7a63dd6efa0984140a72",
+    "semantic_hash": "c6a84f415e1d7a63dd6efa0984140a72"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/src/App.tsx": {
+    "mtime": 1780687340.0302122,
+    "ast_hash": "9454358e4ef245699aadcbd46a2099e6",
+    "semantic_hash": "9454358e4ef245699aadcbd46a2099e6"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/src/api/apiClient.ts": {
+    "mtime": 1780687304.8219802,
+    "ast_hash": "83bfe96f4951b02aa338b901437ee4ca",
+    "semantic_hash": "83bfe96f4951b02aa338b901437ee4ca"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/src/api/fichas.ts": {
+    "mtime": 1780152887.026947,
+    "ast_hash": "227e8ad9bb308f57f318d03a1c6ce16c",
+    "semantic_hash": "227e8ad9bb308f57f318d03a1c6ce16c"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/src/api/notificaciones.ts": {
+    "mtime": 1776998516.3719552,
+    "ast_hash": "f2ccb78149a9c6069787abc9f7a52301",
+    "semantic_hash": "f2ccb78149a9c6069787abc9f7a52301"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/src/components/ConsentimientoInformado.tsx": {
+    "mtime": 1777615455.946562,
+    "ast_hash": "d8ce58de62735e2f376a66b24566c909",
+    "semantic_hash": "d8ce58de62735e2f376a66b24566c909"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/src/components/ConsentimientoModal.tsx": {
+    "mtime": 1776355312.7118676,
+    "ast_hash": "a2baa0dac0dd46d2b5a6d2512a08c56e",
+    "semantic_hash": "a2baa0dac0dd46d2b5a6d2512a08c56e"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/src/components/DataPolicy.tsx": {
+    "mtime": 1777615433.2174032,
+    "ast_hash": "7142528bb9d91ac8a079adc2dc4f6251",
+    "semantic_hash": "7142528bb9d91ac8a079adc2dc4f6251"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/src/components/MedicalRecordForm.tsx": {
+    "mtime": 1780152901.811014,
+    "ast_hash": "953c871e6653a03a2babd16d846f4cf3",
+    "semantic_hash": "953c871e6653a03a2babd16d846f4cf3"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/src/components/NotificacionSettings.tsx": {
+    "mtime": 1776998506.7138777,
+    "ast_hash": "7198496ae907a14c4c2a5485aee392d0",
+    "semantic_hash": "7198496ae907a14c4c2a5485aee392d0"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/src/components/PrivacyPolicy.tsx": {
+    "mtime": 1776993248.5200899,
+    "ast_hash": "5d7488e566a9e53c2a56db8c036b4524",
+    "semantic_hash": "5d7488e566a9e53c2a56db8c036b4524"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/src/components/TermsAndConditions.tsx": {
+    "mtime": 1776993254.4631333,
+    "ast_hash": "d14dfdaf0e2dc2eea1bb1ec0efb3df22",
+    "semantic_hash": "d14dfdaf0e2dc2eea1bb1ec0efb3df22"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/src/data/medicalData.ts": {
+    "mtime": 1780160335.780582,
+    "ast_hash": "3ee69d870becab39e6d09de30f65e3a6",
+    "semantic_hash": "3ee69d870becab39e6d09de30f65e3a6"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/src/main.tsx": {
+    "mtime": 1776962392.5378997,
+    "ast_hash": "447c8ceb74e5081b004ef36157813957",
+    "semantic_hash": "447c8ceb74e5081b004ef36157813957"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/src/pages/ConfirmarCita.tsx": {
+    "mtime": 1775073430.0239851,
+    "ast_hash": "ff7a5a9a7bd3a8bb5c3a71b8ae3aa9da",
+    "semantic_hash": "ff7a5a9a7bd3a8bb5c3a71b8ae3aa9da"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/src/utils/cn.ts": {
+    "mtime": 1773035524.0,
+    "ast_hash": "d9837f38cc05303254571985e3164050",
+    "semantic_hash": "d9837f38cc05303254571985e3164050"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/src/utils/geoData.ts": {
+    "mtime": 1777000323.457286,
+    "ast_hash": "afc40fe545f15c6aeef51882db31b335",
+    "semantic_hash": "afc40fe545f15c6aeef51882db31b335"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tsconfig.json": {
+    "mtime": 1773035524.0,
+    "ast_hash": "c43fbad465f837b222ed6f4b3862df3a",
+    "semantic_hash": "c43fbad465f837b222ed6f4b3862df3a"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/vite.config.ts": {
+    "mtime": 1780620092.4411392,
+    "ast_hash": "60a2631498551884c263541805eceee1",
+    "semantic_hash": "60a2631498551884c263541805eceee1"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/.agent/agents/JSMaster.md": {
+    "mtime": 1776833258.6166363,
+    "ast_hash": "1642cff5d675befd0119947e6621fedb",
+    "semantic_hash": "1642cff5d675befd0119947e6621fedb"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/.agent/agents/SQLArchitect.md": {
+    "mtime": 1778813060.0406337,
+    "ast_hash": "17e458bef9f6e9dc4dd764052dfb96b3",
+    "semantic_hash": "17e458bef9f6e9dc4dd764052dfb96b3"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/.agent/agents/Tester-Flash.md": {
+    "mtime": 1776833272.8497272,
+    "ast_hash": "fc7584b36737430c32a2311ce0ed457d",
+    "semantic_hash": "fc7584b36737430c32a2311ce0ed457d"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/.agent/agents/Ux.md": {
+    "mtime": 1776833268.2736979,
+    "ast_hash": "04b5f9fa6a087173de26047e5385a857",
+    "semantic_hash": "04b5f9fa6a087173de26047e5385a857"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/.agent/agents/legal.md": {
+    "mtime": 1777615211.099945,
+    "ast_hash": "1da233909c38c827309a83a86a652949",
+    "semantic_hash": "1da233909c38c827309a83a86a652949"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/.agent/agents/medic.md": {
+    "mtime": 1776833277.7737584,
+    "ast_hash": "990dfa96cf5ed7de9a42a444d37e08f8",
+    "semantic_hash": "990dfa96cf5ed7de9a42a444d37e08f8"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/.agent/agents/pmo.md": {
+    "mtime": 1776833253.6076045,
+    "ast_hash": "02f7dfb7469aa9195730efcd437d3501",
+    "semantic_hash": "02f7dfb7469aa9195730efcd437d3501"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/ARCHITECTURE.md": {
+    "mtime": 1775073322.1357877,
+    "ast_hash": "1f014a4cfaa3fa4bd6291da69cc088ca",
+    "semantic_hash": "1f014a4cfaa3fa4bd6291da69cc088ca"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/ARCHIVE/plan_tipos_cita_20260326.md": {
+    "mtime": 1774578891.7034378,
+    "ast_hash": "6165ed8d731e03b44f77704f1ba71f56",
+    "semantic_hash": "6165ed8d731e03b44f77704f1ba71f56"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/RESTORE.md": {
+    "mtime": 1777001413.2259266,
+    "ast_hash": "41fd6db8c2b04441c32892b06e511928",
+    "semantic_hash": "41fd6db8c2b04441c32892b06e511928"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/docs/database_schema.html": {
+    "mtime": 1778813615.2286038,
+    "ast_hash": "8eb00c186443f1f5dbe6214b758e14f6",
+    "semantic_hash": "8eb00c186443f1f5dbe6214b758e14f6"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/historial.txt": {
+    "mtime": 1777871715.0135622,
+    "ast_hash": "c1d284b28c65e513f710e51aaa4c0f01",
+    "semantic_hash": "c1d284b28c65e513f710e51aaa4c0f01"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/index.html": {
+    "mtime": 1778567224.6432438,
+    "ast_hash": "8f03fcdb31f54af974f445896080061c",
+    "semantic_hash": "8f03fcdb31f54af974f445896080061c"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/CICLO_DE_PRUEBAS.md": {
+    "mtime": 1780688120.157349,
+    "ast_hash": "8c6438b72258d94f9b3bf49733ee5512",
+    "semantic_hash": "8c6438b72258d94f9b3bf49733ee5512"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/COMANDOS_FASES.md": {
+    "mtime": 1778567162.2818837,
+    "ast_hash": "bf01c25ba3316004914505606d66d145",
+    "semantic_hash": "bf01c25ba3316004914505606d66d145"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/COMPLIANCE.md": {
+    "mtime": 1776354992.9047732,
+    "ast_hash": "2bf4e18b1c6eb6a2bcf73d05ef437cef",
+    "semantic_hash": "2bf4e18b1c6eb6a2bcf73d05ef437cef"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/CONFIGURACION_CI_CD.md": {
+    "mtime": 1777751696.2491584,
+    "ast_hash": "8d8921fc56a5b595088d4efa5e99987e",
+    "semantic_hash": "8d8921fc56a5b595088d4efa5e99987e"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/FLUJO_TESTING.md": {
+    "mtime": 1776888220.180724,
+    "ast_hash": "61cfd652f2b143b77c67b69d29a3d255",
+    "semantic_hash": "61cfd652f2b143b77c67b69d29a3d255"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/PLAN_FICHAS_MEDICAS_ESPECIALIDAD.md": {
+    "mtime": 1779060101.2165897,
+    "ast_hash": "315681cbcb70feded21eda5faf36b4a3",
+    "semantic_hash": "315681cbcb70feded21eda5faf36b4a3"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/PLAN_MIGRACION_HOSTINGER.md": {
+    "mtime": 1777056853.884579,
+    "ast_hash": "91396cefcf2f3acbf066cd1497befd94",
+    "semantic_hash": "91396cefcf2f3acbf066cd1497befd94"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/PROGRESO.md": {
+    "mtime": 1776355111.9045525,
+    "ast_hash": "9b780ab503f44c2cf111841cd54fadaa",
+    "semantic_hash": "9b780ab503f44c2cf111841cd54fadaa"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/PROGRESO_MEDIFY.md": {
+    "mtime": 1778615600.6316075,
+    "ast_hash": "3264a3e01640a458c4426213d87d8464",
+    "semantic_hash": "3264a3e01640a458c4426213d87d8464"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/README.md": {
+    "mtime": 1776833124.4877863,
+    "ast_hash": "8de15528390cffdc24c4fa72af8ca0ee",
+    "semantic_hash": "8de15528390cffdc24c4fa72af8ca0ee"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/REPORTE_BUGS.md": {
+    "mtime": 1776974263.8656914,
+    "ast_hash": "49029d0de78dace1e1044dbaea1adc26",
+    "semantic_hash": "49029d0de78dace1e1044dbaea1adc26"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/REQUISITOS_LEGALES_ARGENTINA.md": {
+    "mtime": 1777955038.246354,
+    "ast_hash": "f20bcc95ef444cb3b27ea64f4426a379",
+    "semantic_hash": "f20bcc95ef444cb3b27ea64f4426a379"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/SECURITY_REPORT.md": {
+    "mtime": 1776401911.1578796,
+    "ast_hash": "7641eabb5d20d759b76f60e04a2b2260",
+    "semantic_hash": "7641eabb5d20d759b76f60e04a2b2260"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/SecurityEngineer.md": {
+    "mtime": 1776401305.6358614,
+    "ast_hash": "5fe5700aae7e6154390a7b5bdb2736cb",
+    "semantic_hash": "5fe5700aae7e6154390a7b5bdb2736cb"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/TAREAS_PAGOS.md": {
+    "mtime": 1776833085.3525476,
+    "ast_hash": "3a525f06930a1c3dc025c9ba9cbf7447",
+    "semantic_hash": "3a525f06930a1c3dc025c9ba9cbf7447"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/TASKS_JSMaster.md": {
+    "mtime": 1776917168.7427075,
+    "ast_hash": "7b90fb9277857731540b739573093b7b",
+    "semantic_hash": "7b90fb9277857731540b739573093b7b"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/TASKS_JSMaster_MEDIFY.md": {
+    "mtime": 1778567019.5270598,
+    "ast_hash": "d5758d04f594dcaabe6c4702af5cf041",
+    "semantic_hash": "d5758d04f594dcaabe6c4702af5cf041"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/TASKS_SQLArchitect.md": {
+    "mtime": 1776917144.739542,
+    "ast_hash": "364e3175ea26364f7bcaba4fda5967c7",
+    "semantic_hash": "364e3175ea26364f7bcaba4fda5967c7"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/TASKS_SQLArchitect_MEDIFY.md": {
+    "mtime": 1778567107.793569,
+    "ast_hash": "cd8044e36513b473bd227fc8b92b0d60",
+    "semantic_hash": "cd8044e36513b473bd227fc8b92b0d60"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/TASKS_UX.md": {
+    "mtime": 1778567142.7097707,
+    "ast_hash": "644508623fbf34a1b68ae5edd2f6f869",
+    "semantic_hash": "644508623fbf34a1b68ae5edd2f6f869"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/tareas/fichas_medicas_especialidad.md": {
+    "mtime": 1779060088.5605109,
+    "ast_hash": "7beb90e0be736e375fd4589e2ca718a7",
+    "semantic_hash": "7beb90e0be736e375fd4589e2ca718a7"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/public/doctor-valeria.svg": {
+    "mtime": 1773035524.0,
+    "ast_hash": "43ea1f4570ce02ac6591ac12e35111f8",
+    "semantic_hash": "43ea1f4570ce02ac6591ac12e35111f8"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/public/mediconecta-logo.svg": {
+    "mtime": 1773035524.0,
+    "ast_hash": "a8c73c1231003708c07af3edfaf01db3",
+    "semantic_hash": "a8c73c1231003708c07af3edfaf01db3"
+  },
+  "/home/mando/Documentos/PaginasWeb/draOssa/public/ossa.jpg": {
+    "mtime": 1774491360.3248258,
+    "ast_hash": "a9ef13831955d2f3b13f420443fb2cd9",
+    "semantic_hash": "a9ef13831955d2f3b13f420443fb2cd9"
+  }
+}

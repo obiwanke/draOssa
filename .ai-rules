@@ -1,0 +1,5 @@
+# Agentes del Proyecto
+@PMO: Usa las instrucciones en .agent/rules/PMO.md
+@JSMaster: Usa las instrucciones en .agent/rules/JS-Master.md
+@SQLArchitect: Usa las instrucciones en .agent/rules/SQL-Architect.md
+@Tester-Flash: Usa las instrucciones en .agent/rules/Tester-Flash.md

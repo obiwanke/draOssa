@@ -1,0 +1,915 @@
+    1  df -l
+    2  df -b
+    3  df
+    4  df -b
+    5  df -bdf -a -h
+    6  df -a -h
+    7  df -l
+    8  df -h
+    9  echo $user
+   10  echo $USER
+   11  echo $HOME
+   12  echo $SHELL
+   13  env
+   14  env USER
+   15  env=USER
+   16  env
+   17  man env
+   18  clear
+   19  env
+   20  ls -a
+   21  rm *.pem
+   22  ls -a
+   23  cat /etc/profile .profile
+   24  alias ll='ls -l'
+   25  ll
+   26  unalias ll
+   27  ll
+   28  nano ~/.bashrc
+   29  nano prueba
+   30  ls
+   31  ls -l prueba
+   32  chmod 744 prueba
+   33  ls -l prueba
+   34  ./prueba 
+   35  nano prueba
+   36  ./prueba 
+   37  nano prueba
+   38  ./prueba 
+   39  nano prueba
+   40  ./prueba 
+   41  nano prueba
+   42  ./prueba 
+   43  nano prueba
+   44  ./prueba 
+   45  nano prueba
+   46  ./prueba 
+   47  nano prueba
+   48  ./prueba 
+   49  nano prueba
+   50  ./prueba 
+   51  nano prueba
+   52  ./prueba 
+   53  nano prueba
+   54  ./prueba 
+   55  nano prueba
+   56  ./prueba 
+   57  nano prueba
+   58  ./prueba 
+   59  nano prueba
+   60  vim prueba
+   61  ls
+   62  cd Descargas/
+   63  nano prueba
+   64  ./prueba 
+   65  nano prueba
+   66  ./prueba 
+   67  nano prueba
+   68  ./prueba 
+   69  nano prueba
+   70  nano prueba
+   71  ./prueba 
+   72  nano prueba
+   73  nano prueba
+   74  nano prueba
+   75  ./prueba 
+   76  nano prueba
+   77  ./prueba 
+   78  nano prueba
+   79  nano variable
+   80  ls
+   81  ls .sh
+   82  ls *.sh
+   83  mv prueba /home/mando/Documentos/
+   84  cd ~ /Documentos
+   85  cd ~/Documentos
+   86  ls
+   87  mkdir AWS
+   88  cd AWS/
+   89  mkdir scripts
+   90  cd ..
+   91  mv prueba /home/mando/Documentos/AWS/scripts/
+   92  cd ~/scripts
+   93  ls
+   94  cd AWS/
+   95  ls
+   96  cd scripts/
+   97  ls
+   98  nano variables
+   99  chmod 744 variables 
+  100  ./variables 
+  101  nano variables
+  102  ./variables 
+  103  cd ~Descargas
+  104  cd ..
+  105  cd ..
+  106  cd ..
+  107  cd Descargas/
+  108  chmod 400 labsuser.pem 
+  109  ssh -i labsuser.pem ec2-user@44.248.56.253
+  110  chmod 400 labsuser\ \(1\).pem 
+  111  ssh -i labsuser\ \(1\).pem  ec2-user@54.185.227.203
+  112  chmond 400 labsuser.pem 
+  113  ssh -i labsuser.pem ec2-user@54.203.126.143
+  114  chmond 400 labsuser.pem 
+  115  chmod 400 labsuser.pem 
+  116  ssh -i labsuser.pem ec2-user@54.203.126.143
+  117  chmod 400 labsuser.pem 
+  118  ssh -i labsuser.pem ec2-user@54.185.157.164
+  119  chmod 400 labsuser.pem 
+  120  ssh -i labsuser.pem ec2-user@35.95.34.223
+  121  cd Descargas/
+  122  ls
+  123  chmod 400 labsuser.pem 
+  124  ssh -i labsuser.pem ec2-user@34.219.36.229
+  125  ls -l
+  126  sudo dnf5 install Webex.rpm
+  127  sudo reboot
+  128  sudo dnf update
+  129  sudo dnf upgrade
+  130  sudo dnf dist upgrade
+  131  sudo dnf  upgrade
+  132  sudo dnf  upgrade --refresh
+  133  sudo dnf system-upgrade download --releasever=43
+  134  dnf5 offline reboot
+  135  sudo dnf5 offline reboot
+  136  ls /boot
+  137  cd /boot/grub2/
+  138  sudo cd /boot/grub2/
+  139  ls
+  140  su
+  141  sudo nano /etc/dnf/dnf.conf 
+  142  rpm -q kernel
+  143  sudo dnf remove kernel-oldversion
+  144  sudo dnf remove kernel-0:6.17.4-200.fc42.x86_64
+  145  rpm -q kernel
+  146  sudo ls /boot/efi/
+  147  sudo ls /boot/efi/EFI
+  148  sudo ls /boot/efi/EFI/fedora
+  149  su
+  150  man hostname
+  151  print hostname
+  152  ls hostname
+  153  more hostname
+  154  sudo dnf upgrade
+  155  sudo dnf update
+  156  sudo reboot
+  157  sudo chmod 400 labsuser.pem 
+  158  ssh -i labsuser.pem ec2-user@35.94.6.207
+  159  sudo chmod 400 labsuser.pem 
+  160  sudo chmod 400 labsuser.pem 
+  161  ssh -i labsuser.pem ec2-user@54.188.127.58
+  162  sudo chmod 400 labsuser.pem 
+  163  ssh -i labsuser.pem ec2-user@54.191.27.162
+  164  ping amazon.com
+  165  nslookup amazon.com
+  166  sudo dnf install git
+  167  ls
+  168  mkdir GitTest
+  169  cd GitTest/
+  170  git init
+  171  ls -ldF
+  172  ls -ldF.*
+  173  ls -ldF .*
+  174  touch newFile
+  175  nano newFile 
+  176  ls
+  177  git commit -m 'primer commit git status'
+  178  git -global armandorivero@gmail.com
+  179  git --global armandorivero@gmail.com
+  180  git config --global armandorivero@gmail.com
+  181  git config --global user.email armandorivero@gmail.com
+  182  git config --global user.name armandor
+  183  git commit -m 'primer commit' git status
+  184  git commit -m 'primer commit' git status
+  185  git commit -m "primer commit" git status
+  186  git commit -m "primer commit"
+  187  ls
+  188  cd ..
+  189  ls
+  190  cd Documentos/
+  191  chmod 400 labsuser.pem 
+  192  ssh -i labsuser.pem ec2-user@44.248.15.209
+  193  sudo dnf install mixxx
+  194  sudo dnf update
+  195  /sbin/python3.13 /home/mando/Documentos/Front-End/prueba.py
+  196  chmod 400 labsuser.pem 
+  197  ssh -i labsuser.pem ec2-user@35.165.104.177
+  198  sudo dnf install localsend
+  199  chmod 400 labsuser.pem 
+  200  su
+  201  su
+  202  cd ..
+  203  cd /home/mando/Documentos/PaginasWeb/draOssa
+  204  npm run dev
+  205  ls
+  206  cd Documentos/
+  207  ls
+  208  cd PaginasWeb/
+  209  cd draOssa/
+  210  ls
+  211  npm run dev
+  212  psql --version
+  213  dnf5 install postgresql
+  214  sudo dnf5 install postgresql
+  215  psq --version
+  216  psql --version
+  217  # Entrar como usuario postgres y crear la base de datos
+  218  sudo -u postgres createdb dra_ossa_db
+  219  # Ejecutar el script que ya creamos en tu proyecto
+  220  sudo -u postgres psql -d dra_ossa_db -f /home/mando/Documentos/PaginasWeb/draOssa/db/schema.sql
+  221  sudo -u postgres createdb dra_ossa_db
+  222  clear
+  223  sudo dnf install postgresql-server postgresql-contrib
+  224  sudo postgresql-setup --initdb
+  225  sudo systenmctl enable --now postgresql
+  226  sudo systemctl enable --now postgresql
+  227  sudo -i -u postgres
+  228  sudo -u postgres psql -d dra_ossa_db -f /home/mando/Documentos/PaginasWeb/draOssa/db/schema.sql 
+  229  sudo -u postgres psql -d dra_ossa_db -f /home/mando/Documentos/PaginasWeb/draOssa/db/schema.sql
+  230  cat /home/mando/Documentos/PaginasWeb/draOssa/db/schema.sql | sudo -u postgres psql -d dra_ossa_db
+  231  sudo -u postgres psql -d dra_ossa_db -c "\dt"
+  232  sudo -i -u postgres
+  233  cd backend && npm install -D @types/pg
+  234  sudo nano /var/lib/pgsql/data/pg_hba.conf
+  235  sudo systemctl restart postgresql
+  236  sudo nano /var/lib/pgsql/data/pg_hba.conf
+  237  sudo systemctl restart postgresql
+  238  cd /home/mando/Documentos/PaginasWeb/draOssa/backend
+  239  npm run dev
+  240  sudo dnf5 update
+  241  cd ..
+  242  ls
+  243  clear
+  244  ls
+  245  cd ..
+  246  ls
+  247  cd Descargas/
+  248  ls
+  249  unrar x Bad\ Cat.rar 
+  250  ps aux
+  251  ps aux | grep nautilus
+  252  sudo kill -9 135187
+  253  ps aux | grep archivos
+  254  ps aux
+  255  cls
+  256  clear
+  257  ps aux
+  258  ps aux | grep nautilus
+  259  sudo kill -9 135819
+  260  1202
+  261  sudo systemctl start postgresql
+  262  ls
+  263  cd backend/
+  264  npm run dev
+  265  sudo dnf update -y
+  266  sudo dnf install docker -y
+  267  sudo systemctl enable --now docker
+  268  docker pull mysql:lastest
+  269  sudo docker pull mysql:lastest
+  270  docker pull mysql:lastest
+  271  cd ..
+  272  npm run dev
+  273  cd /home/mando/Documentos/PaginasWeb/draOssa/backend
+  274  npx ts-node src/corregir-doctor.ts
+  275  npx ts-node test-connection.ts
+  276  npx ts-node-dev test-connection.ts
+  277  node debug-db.js
+  278  pg_isready -h localhost -p 5432 -U postgres
+  279  cd /home/mando/Documentos/PaginasWeb/draOssa
+  280  docker ps
+  281  whereis psql
+  282  cd /home/mando/Documentos/PaginasWeb/draOssa/backend
+  283  node debug-db.js
+  284  npx ts-node-dev src/corregir-doctor.ts
+  285  ss -plnt
+  286  cd /home/mando/Documentos/PaginasWeb/draOssa
+  287  echo hello
+  288  cd /home/mando/Documentos/PaginasWeb/draOssa/backend
+  289  echo test_output > /tmp/test_out.txt
+  290  npx ts-node src/corregir-doctor.ts > /tmp/doctor_out.txt 2>&1
+  291  npm uninstall pg @types/pg && npm install mysql2
+  292  systemctl status mariadb
+  293  systemctl status mysqld
+  294  ss -tln | grep 3306
+  295  mysql -u admin -pLadilla12 -e "SELECT 1;"
+  296  node /tmp/test-db.js
+  297  cd /home/mando/Documentos/PaginasWeb/draOssa/backend
+  298  node /tmp/test-db.js
+  299  cd /home/mando/Documentos/PaginasWeb/draOssa
+  300  curl http://localhost:3000/api/health
+  301  curl -X POST http://localhost:3000/api/doctores -H "Content-Type: application/json" -d '{"name":"Test","specialty":"Test","email":"test@test.com"}'
+  302  ss -tln | grep 3000
+  303  ss -tln | grep 3306
+  304  mysqladmin -u admin -pLadilla12 ping
+  305  mysql -u admin -pLadilla12 dra_ossa_db -e "ALTER TABLE doctores ADD COLUMN IF NOT EXISTS precio_consulta DECIMAL(10,2) DEFAULT 0;"
+  306  mysql -u admin -pLadilla12 dra_ossa_db -e "CREATE TABLE IF NOT EXISTS noticias_salud (
+  307      id INT AUTO_INCREMENT PRIMARY KEY,
+  308      titulo VARCHAR(255) NOT NULL,
+  309      resumen TEXT,
+  310      contenido TEXT,
+  311      imagen_url TEXT,
+  312      fecha_publicacion DATETIME DEFAULT CURRENT_TIMESTAMP
+  313  );"
+  314  mysql -u admin -pLadilla12 dra_ossa_db -e "INSERT INTO noticias_salud (titulo, resumen, contenido, imagen_url) VALUES 
+  315  ('Beneficios de la Dieta Mediterránea', 'Descubre cómo esta dieta puede mejorar tu salud cardiovascular y tu bienestar general.', 'La dieta mediterránea se caracteriza por un alto consumo de vegetales, frutas, legumbres y aceite de oliva, y un moderado consumo de pescado y aves. Diversos estudios han demostrado que seguir este patrón alimenticio reduce significativamente el riesgo de enfermedades del corazón, mejora la función cognitiva y contribuye a una mayor longevidad.', 'https://images.unsplash.com/photo-1490645935967-10de6ba88061?auto=format&fit=crop&q=80&w=1200'),
+  316  ('Importancia del Sueño para tu Sistema Inmunológico', 'Dormir las horas recomendadas es clave para mantener un sistema inmunológico fuerte.', 'Dormir al menos 7-8 horas diarias no solo te ayuda a descansar, sino que permite a tu cuerpo regenerarse y fortalecer su sistema de defensa contra infecciones corporales y virus. La falta prolongada de sueño reduce la cantidad de anticuerpos y células que combaten las enfermedades.', 'https://images.unsplash.com/photo-1512686161-0dfa6c768916?auto=format&fit=crop&q=80&w=1200'),
+  317  ('Cómo Manejar el Estrés en el Trabajo', 'Técnicas sencillas para reducir la ansiedad y mejorar tu salud mental durante la jornada laboral.', 'El estrés laboral constante puede desencadenar una serie de problemas de salud. Aprender a tomar pausas activas, practicar la respiración profunda durante 5 minutos e implementar límites saludables entre la vida personal y laboral, son pequeños pasos que marcarán una gran diferencia.', 'https://images.unsplash.com/photo-1493836512294-502baa1986e2?auto=format&fit=crop&q=80&w=1200');"
+  318  mysql -u admin -pLadilla12 dra_ossa_db -e "ALTER TABLE noticias_salud MODIFY COLUMN contenido LONGTEXT; ALTER TABLE noticias_salud MODIFY COLUMN imagen_url LONGTEXT; ALTER TABLE noticias_salud MODIFY COLUMN resumen LONGTEXT;"
+  319  mysql -u admin -pLadilla12 dra_ossa_db -e "ALTER TABLE citas ADD COLUMN IF NOT EXISTS metodo_pago VARCHAR(50);"
+  320  mysql -u admin -pLadilla12 dra_ossa_db -e "DESCRIBE doctores;"
+  321  mysql -u admin -pLadilla12 dra_ossa_db -e "DESCRIBE doctores;" 2>/dev/null
+  322  mysql -u admin -pLadilla12 dra_ossa_db -e "
+  323  ALTER TABLE doctores 
+  324    ADD COLUMN IF NOT EXISTS anios_experiencia INT DEFAULT 0,
+  325    ADD COLUMN IF NOT EXISTS acerca_de TEXT,
+  326    ADD COLUMN IF NOT EXISTS ciudad VARCHAR(100) DEFAULT 'Bogotá',
+  327    ADD COLUMN IF NOT EXISTS pais VARCHAR(100) DEFAULT 'Colombia',
+  328    ADD COLUMN IF NOT EXISTS idiomas JSON,
+  329    ADD COLUMN IF NOT EXISTS dias_disponibles JSON,
+  330    ADD COLUMN IF NOT EXISTS horarios JSON,
+  331    ADD COLUMN IF NOT EXISTS imagen_url LONGTEXT;
+  332  "
+  333  mysqladmin -u admin -pLadilla12 processlist 2>/dev/null | head -20
+  334  mysql -u admin -pLadilla12 -e "SHOW PROCESSLIST;" 2>/dev/null
+  335  mysql -u admin -pLadilla12 dra_ossa_db <<'EOF'
+  336  ALTER TABLE doctores ADD COLUMN IF NOT EXISTS anios_experiencia INT DEFAULT 0;
+  337  ALTER TABLE doctores ADD COLUMN IF NOT EXISTS acerca_de TEXT;
+  338  ALTER TABLE doctores ADD COLUMN IF NOT EXISTS ciudad VARCHAR(100) DEFAULT 'Bogotá';
+  339  ALTER TABLE doctores ADD COLUMN IF NOT EXISTS pais VARCHAR(100) DEFAULT 'Colombia';
+  340  ALTER TABLE doctores ADD COLUMN IF NOT EXISTS idiomas JSON;
+  341  ALTER TABLE doctores ADD COLUMN IF NOT EXISTS dias_disponibles JSON;
+  342  ALTER TABLE doctores ADD COLUMN IF NOT EXISTS horarios JSON;
+  343  ALTER TABLE doctores ADD COLUMN IF NOT EXISTS imagen_url LONGTEXT;
+  344  EOF
+  345  sudo systemctl restart mariadb
+  346  mysql -u admin -pLadilla12 dra_ossa_db <<'EOF'
+  347  -- Step 1: Update doctores
+  348  ALTER TABLE doctores 
+  349  ADD COLUMN IF NOT EXISTS username VARCHAR(50) UNIQUE AFTER email,
+  350  ADD COLUMN IF NOT EXISTS password_hash VARCHAR(255) AFTER username,
+  351  ADD COLUMN IF NOT EXISTS anios_experiencia INT DEFAULT 0,
+  352  ADD COLUMN IF NOT EXISTS acerca_de TEXT,
+  353  ADD COLUMN IF NOT EXISTS ciudad VARCHAR(100) DEFAULT 'Bogotá',
+  354  ADD COLUMN IF NOT EXISTS pais VARCHAR(100) DEFAULT 'Colombia',
+  355  ADD COLUMN IF NOT EXISTS idiomas JSON,
+  356  ADD COLUMN IF NOT EXISTS dias_disponibles JSON,
+  357  ADD COLUMN IF NOT EXISTS horarios JSON,
+  358  ADD COLUMN IF NOT EXISTS imagen_url LONGTEXT;
+  359  -- Step 2: Update pacientes
+  360  ALTER TABLE pacientes
+  361  ADD COLUMN IF NOT EXISTS sexo VARCHAR(20),
+  362  ADD COLUMN IF NOT EXISTS estado_civil VARCHAR(50),
+  363  ADD COLUMN IF NOT EXISTS direccion TEXT,
+  364  ADD COLUMN IF NOT EXISTS contacto_emergencia VARCHAR(150);
+  365  -- Step 3: Create historias_clinicas
+  366  CREATE TABLE IF NOT EXISTS historias_clinicas (
+  367      id INT AUTO_INCREMENT PRIMARY KEY,
+  368      cita_id INT NOT NULL,
+  369      paciente_id INT NOT NULL,
+  370      doctor_id INT NOT NULL,
+  371      
+  372      -- Motivo
+  373      razon_consulta TEXT,
+  374      tiempo_evolucion VARCHAR(100),
+  375      sintomas_principales TEXT,
+  376      
+  377      -- Antecedentes
+  378      antecedentes_patologicos TEXT,
+  379      antecedentes_no_patologicos TEXT,
+  380      antecedentes_familiares TEXT,
+  381      
+  382      -- Medicación
+  383      medicamentos_actuales TEXT,
+  384      dosis TEXT,
+  385      frecuencia TEXT,
+  386      automedicacion TEXT,
+  387      
+  388      -- Examen Físico
+  389      pa_sistolica INT,
+  390      pa_diastolica INT,
+  391      frecuencia_cardiaca INT,
+  392      temperatura DECIMAL(4,1),
+  393      saturacion_o2 INT,
+  394      hallazgos_relevantes TEXT,
+  395      
+  396      -- Diagnóstico
+  397      diagnostico_presuntivo TEXT,
+  398      diagnostico_diferencial TEXT,
+  399      
+  400      -- Plan
+  401      estudios_solicitados TEXT,
+  402      tratamiento_indicado TEXT,
+  403      medicacion_recetada TEXT,
+  404      recomendaciones TEXT,
+  405      seguimiento TEXT,
+  406      
+  407      creado_en DATETIME DEFAULT CURRENT_TIMESTAMP,
+  408      FOREIGN KEY (cita_id) REFERENCES citas(id),
+  409      FOREIGN KEY (paciente_id) REFERENCES pacientes(id),
+  410      FOREIGN KEY (doctor_id) REFERENCES doctores(id)
+  411  );
+  412  -- Set default credentials for Dra. Claudia Ossa
+  413  UPDATE doctores SET username = 'claudia', password_hash = 'claudia123' WHERE id = 1;
+  414  EOF
+  415  mysql -u admin -pLadilla12 dra_ossa_db -e "DESCRIBE historias_clinicas;" 2>/dev/null
+  416  mysql -u admin -pLadilla12 dra_ossa_db <<'EOF'
+  417  DESCRIBE historias_clinicas;
+  418  EOF
+  419  mysql -u admin -pLadilla12 dra_ossa_db -e "ALTER TABLE doctores ADD COLUMN IF NOT EXISTS anios_experiencia INT DEFAULT 0;" 2>&1 &
+  420  mysql -u admin -pLadilla12 dra_ossa_db -e "SELECT COLUMN_NAME FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_SCHEMA='dra_ossa_db' AND TABLE_NAME='doctores';" 2>/dev/null
+  421  echo "SELECT COLUMN_NAME FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_SCHEMA='dra_ossa_db' AND TABLE_NAME='doctores';" | mysql -u admin -pLadilla12 2>/dev/null
+  422  bash /home/mando/Documentos/PaginasWeb/draOssa/db/migrate_doctores.sh
+  423  docker pull mysql:latest
+  424  sudo docker pull mysql:latest
+  425  sudo dnf install mysql-server -y
+  426  sudo systemctl enable mysqld
+  427  sudo systemctl start mys
+  428  sud mysql
+  429  sudo mysql
+  430  npm install mysql2
+  431  nano .env
+  432  sudo mysql
+  433  nano .env
+  434  cd ..
+  435  mysql -u admin -p dra_ossa_db < db/schema.sql
+  436  cd backend/
+  437  npm run dev
+  438  mysql -u admin -p
+  439  sudo systemctl start mariadb
+  440  mysql -u admin -p
+  441  npm run dev
+  442  sudo systemctl enable --now mariadb
+  443  bash /home/mando/Documentos/PaginasWeb/draOssa/db/migrate_doctores.sh
+  444  sudo dnf5 install beekeeper-studio
+  445  sudo dnf5 install beekeeper
+  446  curl -fsSL https://opencode.ai/install | bash
+  447  opencode
+  448  opencode --help
+  449  open-code --help
+  450  curl -fsSL https://opencode.ai/install | bash
+  451  opencode --help
+  452  ~/.local/bin/opencode --help
+  453  echo 'export PATH=$PATH:~/.local/bin' >> ~/.bashrc
+  454  source ~/.bashrc
+  455  ~/.local/bin/opencode --help
+  456  opencode --help
+  457  opencode .
+  458  ollama serve
+  459  export OPENAI_BASE_URL=http://localhost:11434
+  460  ollama run lllama3
+  461  opencode chat
+  462  opencode  .
+  463  ollama list
+  464  export OPENAI_BASE_URL=http://localhost:11434
+  465  export OPENAI_BASE_URL=http://localhost:11434
+  466  export OPENAI_API_KEY=ollama
+  467  ls
+  468  curl http://localhost:11434/api/tags
+  469  export OPENAI_API_KEY=anything
+  470  export OPENAI_BASE_URL=http://localhost:8000
+  471  litellm --model ollama/llama3
+  472  find ~ -type d -name "llm-env"
+  473  source llm-env/bin/activate
+  474  litellm --model ollama/llama3
+  475  ollama launch openCode
+  476  puedes leer el proyecto?
+  477  opencode .
+  478  export OPENAI_BASE_URL=http://localhost:11434
+  479  export OPENAI_API_KEY=ollama
+  480  opencode chat --model llama3
+  481  opencode . --model llama3
+  482  export OPENAI_BASE_URL=http://localhost:11434
+  483  export OPENAI_API_KEY=ollama
+  484  opencode . --model llama3
+  485  opencode . --model llama3 --base-url http://localhost:11434
+  486  export OPENAI_BASE_URL=http://localhost:11434
+  487  export OPENAI_API_KEY=ollama
+  488  echo $OPENAI_BASE_URL
+  489  opencode . --model llama3
+  490  env OPENAI_BASE_URL=http://localhost:11434 OPENAI_API_KEY=ollama opencode . --model llama3
+  491  opencode chat --model llama3
+  492  opencode --model llama3
+  493  env | grep OPENAI
+  494  ollama run llama3
+  495  cls
+  496  clear
+  497  pip install litellm
+  498  litellm --model ollama/llama3
+  499  pip install "litellm[proxy]"
+  500  pip install websockets
+  501  litellm --model ollama/llama3
+  502  pip install "litellm[proxy]"
+  503  sudo apt install python3-dev build-essential
+  504  sudo dnf install python3-devel gcc
+  505  pip install "litellm[proxy]"
+  506  litellm --model ollama/llama3
+  507  sudo dnf install python3.11 python3.11-devel
+  508  python3.11 -m venv llm-env
+  509  source llm-env/bin/activate
+  510  pip install --upgrade pip
+  511  pip install "litellm[proxy]"
+  512  litellm --model ollama/llama3
+  513  opencode chat --model ollama/llama3
+  514  opencode  --model ollama/llama3
+  515  opencode .
+  516  ollama list
+  517  ollama opencode
+  518  ollama run opencode
+  519  ollama list
+  520  opencode .
+  521  llama launch OpenCode
+  522  ollama list
+  523  llama launch OpenCode
+  524  ollama run opencode
+  525  opencode .
+  526  ollama launch claude
+  527  ollama list
+  528  ollama signin
+  529  ollama run qwen3.5
+  530  ollama run qwen3.5-cloud
+  531  ollama run qwen3-coder:480b-cloud
+  532  opencode   .
+  533  ollama run Opencode
+  534  ollama launch Opencode
+  535  ollama list
+  536  ollama rm qwen2.5-coder:7b
+  537  ollama list
+  538  systemctl show ollama --property=Enviroment
+  539  sudo systemctl edit ollama.service
+  540  sudo systemctl daemon-reload
+  541  sudo systemctl restart ollama
+  542  ollama list
+  543  ollama launch Opencode
+  544  ollama signin
+  545  ollama pull qwen2.5-coder:cloud
+  546  ollama pull qwen3-coder:480b-cloud
+  547  ollama launch Opencode
+  548  ollama run qwen2.5-coder:cloud
+  549  ollama run qwen3-coder:480b-cloud
+  550  ollama rm llama3:latest
+  551  ollama rm llama3.1:latest
+  552  ollama list
+  553  su
+  554  mokutil --sb-state
+  555  sudo /usr/src/kernels/$(uname -r)/scripts/sign-file sha256 ./MOK.priv ./MOK.der $(modinfo -n vboxdrv)
+  556  sudo /sbin/vboxconfig
+  557  sudo dnf update kernel kernel-devel kernel-headers -y
+  558  sudo dnf remove binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms
+  559  sudo dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms -y
+  560  mokutil --sb-state
+  561  sudo dnf update kernel kernel-devel kernel-headers -y
+  562  sudo dnf install gcc make perl kernel-devel-$(uname -r) kernel-headers-$(uname -r) dkms elfutils-libelf-devel -y
+  563  sudo /sbin/vboxconfig
+  564  tail -n 15 /var/log/vbox-setup.log
+  565  sudo dnf remove VirtualBox-*
+  566  sudo dnf install https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
+  567  sudo dnf install VirtualBox kmod-VirtualBox akmod-VirtualBox
+  568  dnf install akmod-VirtualBox kernel-devel-$(uname -r)
+  569  sudo dnf install akmod-VirtualBox kernel-devel-$(uname -r)
+  570  reboot
+  571  opencode  .
+  572  ollama list
+  573  ollama run minimax-m2.7-cloud
+  574  ollama run minimax-m2.7:cloud
+  575  ollama list
+  576  cd ..
+  577  systemctl show ollama --property=Enviroment
+  578  sudo systemctl edit ollama.service
+  579  ollama list
+  580  cd..
+  581  cd ..
+  582  ls
+  583  cd charryTech/
+  584  npm run dev
+  585  ls
+  586  cd charrytech/
+  587  ls
+  588  cd client/
+  589  npm install
+  590     cd ../server && npm install
+  591  npm install
+  592  npx prisma migrate dev
+  593  opencode
+  594  cd ..
+  595  ls
+  596  cd draOssa/
+  597  opencode
+  598  cd..
+  599  cd ..
+  600  ls
+  601  cd charrytech/
+  602  ls
+  603  cd charrytech/
+  604  ls
+  605  cd server/
+  606  npm run dev
+  607  cd ..
+  608  npm run dev
+  609  ls
+  610  mysql -u root -p dra_ossa_db < db/migration_v9_notificaciones.sql
+  611  mysql -u admin -p dra_ossa_db < db/migration_v9_notificaciones.sql
+  612  cd backend && npm install
+  613  export OPENAI_BASE_URL="http://localhost:4000/v1"
+  614  export OPENAI_API_KEY="test"
+  615  opencode
+  616  nano ~/.bashrc
+  617  opencode
+  618  source ~/.bashrc
+  619  opencode
+  620  export OPENAI_BASE_URL=http://localhost:4000/v1
+  621  export OPENAI_API_KEY=sk-anything
+  622  opencode
+  623  nano ~/.bashrc
+  624  echo $OPENAI_BASE_URL
+  625  export OPENAI_API_BASE=http://localhost:4000/v1
+  626  export OPENAI_BASE_URL=http://localhost:4000/v1
+  627  export OPENAI_API_KEY=sk-anything
+  628  opencode
+  629  env | grep OPENAI
+  630  OPENAI_API_BASE=http://localhost:4000/v1 OPENAI_BASE_URL=http://localhost:4000/v1 OPENAI_API_KEY=sk-anything opencode
+  631  OPENAI_API_BASE=http://localhost:4000/v1 OPENAI_BASE_URL=http://localhost:4000/v1 OPENAI_API_KEY=sk-anything opencode
+  632  rm -rf ~/.config/opencode
+  633  OPENAI_API_BASE=http://localhost:4000/v1 OPENAI_BASE_URL=http://localhost:4000/v1 OPENAI_API_KEY=sk-anything opencode
+  634  curl http://localhost:4000/v1/models
+  635  curl https://api.openai.com/v1/models
+  636  nano ai.py
+  637  chmod +x ai.py
+  638  nano ~/.bashrc
+  639  ls
+  640  ai llama
+  641  ai.py llama
+  642  nano ~/.bashrc
+  643  ai llama
+  644  pwd
+  645  nano ~/.bashrc
+  646  ai llama
+  647  source ~/.bashrc
+  648  ls
+  649  clear
+  650  pwd
+  651  source ~/.bashrc
+  652  ls
+  653  nano ~/.bashrc
+  654  source ~/.bashrc
+  655  ai llama
+  656  nano ai.py 
+  657  ai llama
+  658  nano ai.py 
+  659  ai llama
+  660  nano ai.py 
+  661  rm ai.py 
+  662  nano ai.py 
+  663  chmod +x ai.py
+  664  ai llama
+  665  opencode
+  666  cd ..
+  667  cd charrytech/
+  668  openCode
+  669  openCode   .
+  670  cd ..
+  671  cd draOssa/
+  672  opencode
+  673  ls
+  674  cd ..
+  675  cd charrytech/
+  676  opencode   .
+  677  echo $OPENAI_BASE_URL
+  678  nano ~/.bashrc
+  679  source ~/.bashrc
+  680  opencode   .
+  681  opencode   .
+  682  nano ~/.bashrc
+  683  source ~/.bashrc
+  684  echo $OPENAI_BASE_URL
+  685  echo $OPENAI_API_KEY
+  686  opencode   .
+  687  ls
+  688  npm run dev
+  689  pip install litellm
+  690  export GROQ_API_KEY=xxxxx  # removed for security
+  691  echo $GROQ_API_KEY
+  692  nano config.yaml
+  693  cd..
+  694  cd ..
+  695  ls
+  696  nano config.yaml
+  697  litellm --config config.yaml
+  698  nano config.yaml
+  699  litellm --config config.yaml --loop asyncio
+  700  pip uninstall uvloop
+  701  litellm --config config.yaml --loop asyncio
+  702  litellm --config config.yaml
+  703  python3.11 -m venv litellm-env
+  704  source litellm-env/bin/activate
+  705  pip install litellm
+  706  litellm --config config.yaml
+  707  pip install 'litellm[proxy]'
+  708  ls
+  709  litellm --config config.yaml
+  710  pkill -f litellm
+  711  cls
+  712  clear
+  713  litellm --config config.yaml
+  714  curl http://localhost:4000/v1/models
+  715  litellm --config config.yaml
+  716  dnf5 update
+  717  sudo dnf5 update
+  718  sudo dnf5 update antigravity
+  719  cd draOssa/
+  720  ls
+  721  cd backend/
+  722  npm run dev
+  723  cd ..
+  724  curl http://localhost:4000/v1/models
+  725  nano ~/.config/opencode/config.json
+  726  ls
+  727  nano  config.yaml 
+  728  nano ~/.bashrc
+  729  nano  config.yaml 
+  730  curl http://localhost:4000/v1/models
+  731  echo $GROQ_API_KEY
+  732  pkill -f litellm
+  733  curl http://localhost:4000/v1/models
+  734  export OPENAI_BASE_URL=http://localhost:4000/v1
+  735  export OPENAI_API_KEY=anything
+  736  ls
+  737  cd draOssa/
+  738  ls
+  739  npm install @heroicons/react
+  740  my sql -u admin -p dra_ossa_db < db/migration_10_pacientes_campos.sql
+  741  ls
+  742  cd db/
+  743  ls
+  744  mysql -u admin -p dra_ossa_db < db/migration_10_pacientes_campos.sql
+  745  mysql -u admin -p dra_ossa_db migration_10_pacientes_campos.sql
+  746  clear
+  747  cd ..
+  748  ls
+  749  cd charrytech/
+  750  npm run dev
+  751  ls
+  752  cd charrytech/
+  753  npm run dev
+  754  sudo ndf5 install samba-client
+  755  sudo dnf5 install samba-client
+  756  ifconfig
+  757  ping 192.168.1.100
+  758  nc -zv 192.168.1.100 445
+  759  nc -zv 192.168.0.70 445
+  760  smbclient -L //192.168.0.70 -U david
+  761  smbclient -L //192.168.0.70 -U david -m SMB3
+  762  smbclient -L //192.168.0.70 -U david -m SMB2
+  763  smbclient -L //192.168.0.70 -U david
+  764  smbclient -L //192.168.0.70
+  765  smbclient -L //192.168.0.70 -U david -m SMB3
+  766  smbclient -L //192.168.0.70 -U david -m SMB2
+  767  smbclient -L //192.168.0.70 -U david -m SMB4
+  768  smbclient  //192.168.0.70 -U david -m SMB3
+  769  smbclient "//192.168.0.70/Tu Taller" -U david -m SMB3
+  770  smbclient "//192.168.0.70/Tu Taller" -U david -m SMB2
+  771  smbclient "//192.168.0.70/Tu Taller" -U david -m 
+  772  smbclient -L "//192.168.0.70/ -U david -m 
+  773  smbclient -L //192.168.0.70 -U david -m SMB4
+  774  smbclient -L //192.168.0.70 -U david -m 
+  775  smbclient -L //192.168.0.70 -U david -m SMB3
+  776  ping 192.168.0.70
+  777  smbclient //192.168.0.70/TuTaller -U david -m SMB3
+  778  smbclient -L //192.168.0.70 -U david -m SMB3
+  779  nc -zv 192.168.0.70 445
+  780  smbclient -L //192.168.0.70 -U david -m SMB3
+  781  smbclient -L //192.168.0.70 -U david -m SMB
+  782  smbclient -L //192.168.0.70 -U david -m 
+  783  opencode   .
+  784  sudo snf5 update antigravity
+  785  sudo dnf5 update antigravity
+  786  sudo dnf5 update
+  787  opencode
+  788  dnf5 install gh
+  789  sudo dnf5 install gh
+  790  git init
+  791  git auth login
+  792  gh auth login
+  793  git auth login
+  794  gh auth login
+  795  git init
+  796  git add
+  797  git add .
+  798  git commit -m "Primera version"
+  799  git branch -M main
+  800  gh repo create charrytech --private --push
+  801  gh repo create charrytech --private --source=. --remote=origin --push
+  802  ls
+  803  git remote add origin https://github.com/obiwanke/charrytech
+  804  git push -u origin main
+  805  git remote add origin https://github.com/obiwanke/charrytech.git
+  806  git remote set-url origin https://github.com/obiwanke/charrytech.git
+  807  git push -u origin main
+  808  gh auth login
+  809  git push -u origin main
+  810  git pull origin main --rebase
+  811  git push -u origin main
+  812  ls
+  813  opencode  .
+  814  opencode   .
+  815  opencode .
+  816  opencode   .
+  817  opencode  .
+  818  opencode .
+  819  opencode
+  820  which opencode
+  821  curl -fsSL https://opencode.ai/install | bash
+  822  opencode
+  823  opencode   .
+  824  opencode  .
+  825  opencode
+  826  cd ..
+  827  cd draOssa/
+  828  ls
+  829  cd backend/
+  830  npm run dev
+  831  npm run dev
+  832  cd ..
+  833  cd draOssa/
+  834  npm run dev
+  835  opencode
+  836  opencode logout
+  837  opencode login --reauth
+  838  opencode login --session
+  839  opencode --session
+  840  npm run dev -- --host
+  841  mysql -u admin -p -e "DESCRIBE doctores;" dra_ossa_db
+  842  cd ..
+  843  ls
+  844  nano backup.sh 
+  845  ./ backup.sh 
+  846  ./backup.sh 
+  847  ls
+  848  ls -l
+  849  cd ..
+  850  cd backups/
+  851  ls
+  852  cd draOssa/
+  853  ls
+  854  ls -l
+  855  ./backup.sh 
+  856  cd ..
+  857  ./backup.sh 
+  858  ls
+  859  cd draOssa/
+  860  ./backup.sh 
+  861  ls
+  862  cd ..
+  863  ls
+  864  cd draOssa/
+  865  ls
+  866  ./backup.sh 
+  867  opencode --help
+  868  ls ~/.config/opencode/
+  869  nano ~/.config/opencode/antigravity-accounts.json
+  870  nano ~/.config/opencode/package.json 
+  871  opencode auth list
+  872  npm uninstall -g opencode
+  873  opencode
+  874  rm -rf ~/.opencode
+  875  sudo rm /usr/local/bin/opencode
+  876  rm -rf ~/.config/opencode
+  877  nano ~/.bashrc 
+  878  source ~/.bashrc
+  879  opencode
+  880  npm run dev -- --host
+  881  opencode1
+  882  npm i -g opencode-ai
+  883  dnf5 install opencode
+  884  sudo dnf5 install opencode
+  885  curl -fsSL https://opencode.ai/install | bash
+  886  nano ~/.bashrc 
+  887  opencode1 login
+  888  opencode1 .. login
+  889  ls -l ~/opencode
+  890  ls -l ~/.opencode
+  891  nano ~/.bashrc 
+  892  source ~/.bashrc
+  893  opencode1 .. login
+  894  opencode1 login
+  895  opencode1
+  896  opencode1 auth
+  897  opencode1 auth logout
+  898  opencode1
+  899  opencode1 auth login
+  900  ls ~/.config/
+  901  opencode auth status
+  902  opencode --log-level
+  903  opencode providers
+  904  opencode providers list
+  905  nano ~/.local/share/opencode/auth.json 
+  906  opencode1
+  907  npm run dev
+  908  npm run dev
+  909  ls
+  910  ./ backup.sh 
+  911  ./backup.sh 
+  912  opencode1
+  913  aws s3 ls s3://charrytech.com.ar
+  914  history
+  915  history > historial.txt
